@@ -1,0 +1,6 @@
+interface:
+  display_name: "CodexCallDSH"
+  short_description: "自动把适合的任务交给 DeepSeek Harness，保存会话并由 Codex 验收和接手"
+  default_prompt: "使用 $codex-call-dsh 判断此任务适合交给 DSH 的部分，完成并验收，只汇报最终结果。"
+policy:
+  allow_implicit_invocation: true
